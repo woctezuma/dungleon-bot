@@ -3,7 +3,10 @@
 Data consists in:
 - `dungleon_guesses.txt`: a list of 20258 potential guesses, not necessarily valid,
 - `dungleon_solutions.seen.txt`: a list of 394 solutions, seen* up to Dungleon n°576 (included) on September 4, 2023,
-- `dungleon_solutions.txt`: the exhaustive list of 3268 solutions.
+- `dungleon_solutions.txt`: the exhaustive list of 3268 solutions,
+- `snapshot.json`: the machine-readable snapshot date, puzzle number, and exclusions.
+
+Run `python -m dungleon_bot validate-data --data-dir data` after updating these files. The validator checks their counts, uniqueness, lengths, alphabet, and subset relationships.
 
 > [!Note]
 > \* The seen solutions do not include:
